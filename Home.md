@@ -2,8 +2,6 @@ Welcome to the DeathTraffic wiki!
 
 
 
-Testing documentation:
-https://docs.google.com/document/d/150xQ7WBYSwSqqVRwewO9DeqpS61ZjTfv-6H4Xy8emgs/edit?usp=sharing
 
 
 
@@ -33,6 +31,10 @@ Atsidarius DeathTraffic katalogą atidarome programą pavadinimu DeathTraffic ir
 
 # Žaidmas 
 Mašinėlė valdoma klaviatūros klavišais WASD, sustabdymas - klavišas P(ESC).
+
+# Testavimas
+Testing documentation:
+https://docs.google.com/document/d/150xQ7WBYSwSqqVRwewO9DeqpS61ZjTfv-6H4Xy8emgs/edit?usp=sharing
 
 # Architektūra
 Architektura vaizduoja UNITY script'ų hierarchiją.
